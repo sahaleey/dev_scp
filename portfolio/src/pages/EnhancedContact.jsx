@@ -54,7 +54,7 @@ const EnhancedContact = () => {
     },
     {
       icon: <FaWhatsapp />,
-      url: "https://wa.me/919846187150",
+      url: "https://wa.me/919645491905",
       name: "WhatsApp",
       color: "hover:text-green-500 dark:hover:text-green-400",
     },
@@ -78,7 +78,7 @@ const EnhancedContact = () => {
     {
       icon: <FiPhone className="text-xl" />,
       title: "Phone",
-      value: "+91 9846 187150, +91 90744 83285",
+      value: "+91 9645 491905, +91 90744 83285",
       color: "#10b981",
       link: "tel:+919846187150",
     },
@@ -284,8 +284,8 @@ const EnhancedContact = () => {
                 status.sending
                   ? "bg-gray-400 dark:bg-gray-600 text-gray-700 dark:text-gray-300"
                   : status.success
-                  ? "bg-green-500 text-white"
-                  : "bg-gradient-to-r from-blue-500 to-cyan-500 text-white hover:shadow-lg hover:shadow-cyan-500/25"
+                    ? "bg-green-500 text-white"
+                    : "bg-gradient-to-r from-blue-500 to-cyan-500 text-white hover:shadow-lg hover:shadow-cyan-500/25"
               }`}
             >
               {status.sending ? (

@@ -38,7 +38,7 @@ const About = () => {
   ];
 
   const stats = [
-    { value: "2+", label: "Years Experience", icon: <FiClock /> },
+    { value: "5+", label: "Years Experience", icon: <FiClock /> },
     { value: "15+", label: "Projects Completed", icon: <FiCode /> },
     { value: "100%", label: "Client Satisfaction", icon: <FiHeart /> },
     { value: "10+", label: "Technologies", icon: <FiAward /> },
