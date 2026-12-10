@@ -4,33 +4,33 @@ import { FiExternalLink, FiGithub, FiArrowRight } from "react-icons/fi";
 const Projects = () => {
   const projects = [
     {
-      title: "Union Website",
+      title: "College Website",
       description:
-        "A modern portfolio website built with React and Tailwind CSS, featuring smooth animations and responsive design.",
-      image: "/image/abha.jpg",
+        "A responsive college website built with React, Tailwind CSS, and Framer Motion, featuring smooth animations and a modern design.",
+      image: "/image/nahj.png",
       tech: ["React", "Tailwind CSS", "Framer Motion"],
-      liveDemo: "https://abha-web.vercel.app",
-      github: "https://github.com/sahaleey/Abha-web",
+      liveDemo: "https://nric.in",
+      github: "https://github.com/sahaleey/NRIC",
       category: "Web Development",
     },
     {
-      title: "Blog Platform",
+      title: "Student Profile Management System",
       description:
-        "A multilingual blog platform with Firebase Auth, real-time interactions, and admin dashboard for student community.",
-      image: "/image/Capture.JPG",
-      tech: ["React", "Node.js", "Firebase", "MongoDB"],
-      liveDemo: "https://aljazeera-web.vercel.app",
-      github: "https://github.com/sahaleey/aljazeera-web",
+        "A full-stack web application for managing student profiles, built with Next.js, Node.js, Postgres, and NeonDB.",
+      image: "/image/students_portal.png",
+      tech: ["Next.js", "Node.js", "Postgres", "NeonDB"],
+      liveDemo: "https://nahj-studentsprofile.vercel.app",
+      github: "https://github.com/sahaleey/Students_Profile",
       category: "Full-Stack",
     },
     {
-      title: "Digital Menu App",
+      title: "Lafzoon Hisan Blog",
       description:
-        "A modern digital menu web application with real-time updates and seamless user experience.",
-      image: "/image/citrus.jpg",
-      tech: ["React", "Node.js", "MongoDB", "Tailwind CSS"],
-      liveDemo: "https://citrus-juicerie.vercel.app",
-      github: "https://github.com/sahaleey/Citrus",
+        "A blog website built with Next.js, Tailwind CSS, and Framer Motion, featuring a clean design and smooth animations.",
+      image: "/image/lafzoon.png",
+      tech: ["Next.js", "Node.js", "Postgres", "Tailwind CSS"],
+      liveDemo: "https://lafzoon-blog.vercel.app/",
+      github: "https://github.com/hisan/lafzoon-blog",
       category: "Web Application",
     },
   ];
