@@ -80,14 +80,14 @@ const EnhancedContact = () => {
       title: "Phone",
       value: "+91 9645 491905, +91 90744 83285",
       color: "#10b981",
-      link: "tel:+919846187150",
+      link: "tel:+919645491905",
     },
     {
       icon: <FaWhatsapp className="text-xl" />,
       title: "WhatsApp",
       value: "Instant Chat Available",
       color: "#22c55e",
-      link: "https://wa.me/919846187150",
+      link: "https://wa.me/919645491905",
     },
   ];
 
